@@ -1,3 +1,7 @@
+[![make.fun bounty Maze Blitz](https://img.shields.io/badge/make.fun-bounty_Maze_Blitz-blue)](https://make.fun/bounty/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142)
+
+**make.fun bounty:** [Maze Blitz - Fastest Python Solver Wins](https://make.fun/bounty/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142)
+
 # 64-Maze Blitz solver v2
 
 Bitboard bidirectional BFS: each maze packed into one big integer, whole
